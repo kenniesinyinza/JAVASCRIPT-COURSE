@@ -68,3 +68,7 @@ function multiply(a,b){
  console.log(calculateAge(2013,2026));
 
   
+function calculateAge(birthyear,currentyear){
+    return birthyear - currentyear;
+}
+console.log(calculateAge(2013-2026));
