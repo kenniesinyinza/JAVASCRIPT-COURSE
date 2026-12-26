@@ -25,3 +25,4 @@ console.log(Math.floor(Math.random() * 100)+1);
 
 //ceil round up to the smallest number
 // round  deal with largest number
+//call
